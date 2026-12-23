@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SND Tech | Websites, E-commerce and Android Apps</title>
+<meta name="description" content="SND Tech designs and develops e-commerce stores, business websites and Android applications.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gun:#22262d;--plate:#2e333c;--steel:#c6ccd4;--light:#eceef1;--amber:#f59f2c;--ink:#1c2026}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.65 Barlow,Arial,sans-serif;background:var(--gun);color:var(--steel)}
+h1,h2,h3,.brand{font-family:'Chakra Petch',Arial,sans-serif;line-height:1.2;color:#fff}
+h1{font-size:clamp(2rem,4.5vw,3.3rem)}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:28px}
+h3{font-size:1.25rem;margin-bottom:8px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--gun);border-bottom:2px solid var(--amber)}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;font-size:1.3rem}
+.brand img{height:42px}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a:hover{color:var(--amber)}
+section{padding:80px 0;scroll-margin-top:60px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero img{width:100%;filter:drop-shadow(0 20px 30px #0008)}
+.hero p{margin:20px 0 30px;font-size:1.15rem;max-width:46ch}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font:700 1rem 'Chakra Petch',Arial,sans-serif;padding:13px 26px;border:2px solid var(--amber);margin:0 10px 10px 0;cursor:pointer;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn.alt{background:none;color:#fff;clip-path:none}
+.light{background:var(--light);color:var(--ink)}
+.light h2,.light h3{color:var(--ink)}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#b9bfc8;border:2px solid #b9bfc8}
+.services article{background:#fff;padding:30px}
+.services article.main{grid-column:1/-1;background:var(--plate);color:var(--steel);border-left:8px solid var(--amber)}
+.light .main h3{color:#fff}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--amber);padding-top:16px}
+.steps h3::before{content:counter(s) ". "}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{display:grid;gap:14px}
+label{display:grid;gap:4px;font-weight:600;color:var(--ink)}
+input,select,textarea{font:inherit;padding:11px;border:1px solid #8c939e;background:#fff;color:var(--ink);width:100%}
+form .btn{justify-self:start}
+footer{padding:34px 0;border-top:2px solid var(--amber);text-align:center}
+@media(max-width:780px){.hero .wrap,.two,.services{grid-template-columns:1fr}.hero img{order:-1}.steps{grid-template-columns:1fr 1fr}section{padding:56px 0}header{position:static}}
+@media(max-width:460px){.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+<a class="brand" href="#home"><img src="logo.png" alt="">SND Tech</a>
+<div class="links"><a href="#services">Services</a><a href="#process">How we work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div>
+<h1>We build online stores, websites and Android apps</h1>
+<p>SND Tech designs and develops digital products for businesses, from your first website to a full e-commerce store with its own mobile app.</p>
+<a class="btn" href="#contact">Start your project</a><a class="btn alt" href="#services">See our services</a>
+</div>
+<img src="logo.png" alt="SND Tech logo">
+</div></section>
+
+<section class="light" id="services"><div class="wrap">
+<h2>Our services</h2>
+<div class="services">
+<article class="main"><h3>E-commerce website development</h3><p>Online stores with product catalogues, shopping cart, secure payment gateway integration, order tracking and an admin panel to manage it all.</p></article>
+<article><h3>Business websites</h3><p>Professional company sites that explain what you do and make it easy for customers to reach you.</p></article>
+<article><h3>Android applications</h3><p>Custom Android apps for shopping, bookings, services and internal business use, with help publishing to Google Play.</p></article>
+<article><h3>Web applications</h3><p>Portals, dashboards and booking systems shaped around the way your business works.</p></article>
+<article><h3>UI design and support</h3><p>Clean, mobile-friendly designs, plus updates and fixes after launch.</p></article>
+</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<h2>How we work</h2>
+<ol class="steps">
+<li><h3>Discuss</h3><p>You tell us your goals, features and budget.</p></li>
+<li><h3>Design</h3><p>We share layouts and refine them with your feedback.</p></li>
+<li><h3>Develop</h3><p>We build and test on phones and computers.</p></li>
+<li><h3>Launch</h3><p>We publish your site or app and support you afterwards.</p></li>
+</ol>
+</div></section>
+
+<section class="light" id="about"><div class="wrap two">
+<h2>About SND Tech</h2>
+<div><p>SND Tech is a development company focused on e-commerce, websites and Android applications. We keep communication simple, explain choices in plain language and build products that are easy for you to run.</p></div>
+</div></section>
+
+<section class="light" id="contact" style="border-top:1px solid #b9bfc8"><div class="wrap two">
+<div><h2>Tell us about your project</h2><p>Send us a few details, or write to us directly at<br><a href="mailto:srinadht276@gmail.com"><strong>srinadht276@gmail.com</strong></a></p></div>
+<form id="f">
+<label>Your name<input name="name" required></label>
+<label>Your email<input type="email" name="email" required></label>
+<label>What do you need?<select name="type"><option>E-commerce website</option><option>Business website</option><option>Android application</option><option>Something else</option></select></label>
+<label>Project details<textarea name="msg" rows="5" required></textarea></label>
+<button class="btn" type="submit">Open email to send</button>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="y">2026</span> SND Tech. <a href="mailto:srinadht276@gmail.com">srinadht276@gmail.com</a></div></footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(this);
+  location.href='mailto:srinadht276@gmail.com?subject='+encodeURIComponent('Project enquiry: '+d.get('type'))+
+  '&body='+encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\n\n'+d.get('msg'));
+});
+</script>
+</body>
+</html>
